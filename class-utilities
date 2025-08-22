@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Homework10</title>
+         <title>Bootstrap</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    </head>
+    <body>
+    
+    <body style="background-color: red;">
+    <style>
+    
+    div.static {
+    position: static;
+    border: 3px solid orange;
+    }
+    
+    
+    
+   div.absolute{
+          position: absolute;
+          left: 20px;
+          border: 4px solid green;
+          
+          }
+          
+          div {
+  background-color:#000000;
+  color: #ffffff;
+  font-size: 20px;
+  padding: 20px;
+  text-align: center;
+  animation: India 2s infinite;
+  animation-name: India;
+  animation-duration: 9s;
+}
+
+@keyframes India {
+  0% {background-color: orange;}
+  25% {background-color: white;}
+  50% {background-color: green;}
+  
+  
+
+}
+
+          
+    
+    
+    </style>
+    <div class="static"><a href="https://www.india.gov.in/">India independence day </a></div>
+        <div class="absolute">78 YEARS OF INDIA</div>
+      
+      </div>
+      
+  
+  <h1></h1>
+  <p style="color: blue; font-size: 200px;"><a href="https://www.codingal.com"></a><center></center></p>
+  <div class="pff">
+India
+  </div>
+  
+  <!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Box (No CSS)</title>
+</head>
+<body>
+
+    
+    <div>
+        Celebrating 78 YEARS OF <p style="color:orange;">I</p><p style="color: green;">N<p style="color:orange;">D<p style="color:green;">I<p style="color:orange;">A
+    </div>
+
+    <p>
+   
+</body>
+</html>
+  <hr><br><br><br><br> 
+        <center><h1>Sam's hobbies</h1>
+        <p>
+        <div class="container">
+            
+            </div>
+            <div class="container-fluid"><--Website continuees after this --></div>
+            <h2> Sam's hobbies:</h2>
+            
+            <div class="container bg-primary">
+                <h1>1. Football</h1>
+                <p>One of Sam's favorite hobbies is football</p> 
+            </div>
+            <div class="container bg-secondary">
+                <h1>2. Cricket </h1>
+                <p>Another one is cricket.</p>
+            </div>
+            <div class="container bg-success">
+                <h1>3. Reading</h1>
+                <p>Sam likes reading esepcially since he likes English.</p>
+                </div>
+                <div class="container bg-info">
+                    <h1>4. Eating</h1>
+                    <p>Sam loves eating, <b>In fact</b> He loves eating too much!</p>
+                </div>
+                <div class="container bg-danger">
+                    <h1>5. Go to school.</h1>
+                    <p>Same must go to school to learn.</p>
+                </div>
+                </center>
+                <h2>JeansBuy</h2>
+                <div class="container">
+                    <div>
+                        <h2 style="color:orange;">Buy jeans now wiht this website</h2>
+                        <p>Find the right pair at the right time</p>
+                    </div>
+                    <div>
+                        <h2>Buy your Jeans</h2>
+                        <input type="Submit" alt="Buy">
+                        <button type="button" class="btn-btn-primary">
+                            Download your favorite pair!</button>
+                            <button type="button" class="btn-btn-primary">
+                                Donate to JeansBuy!</button>
+
+                            </div>
+                            <h1>Your JeansBuy notices,messages, and new deals and buys.</h1>
+                            <span class="badges badge-primary">Notices 2
+                            </span>
+                            <span class="badges badge-danger">Messages and Deals 10.</span>
+                        </div>
+                        <h1> Download your jean's image</h1>
+                        <div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width:60%">10% download complete</div>
+                            </div>
+                            </div
+
+
+
+
+               
+                
+                
+            </body>
+            </html>
